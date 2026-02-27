@@ -1,5 +1,4 @@
-# love
-[index.html](https://github.com/user-attachments/files/25607386/index.html)
+
 <!DOCTYPE html>
 <html>
 <head>
